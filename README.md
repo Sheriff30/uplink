@@ -2,7 +2,7 @@
 
 The site and the desk of an uptime service: a pulse you can unplug, prices, searchable docs, status, what’s new, and monitors of your own.
 
-**Live:** https://LIVE
+**Live:** https://uplink-bay.vercel.app
 
 ## What it does
 
