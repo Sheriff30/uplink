@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "description": "Asks your site if it’s there, every few seconds, and wakes the right person when it isn’t.",
   "engines": {
     "node": ">=22.22.0"
   },
@@ -18,10 +19,9 @@
     "check": "prettier --check . && pnpm lint && pnpm typecheck && pnpm test"
   },
   "dependencies": {
-    "@fontsource-variable/baloo-bhaijaan-2": "^5.0.0",
-    "@fontsource-variable/figtree": "^5.0.0",
-    "@fontsource-variable/spline-sans-mono": "^5.0.0",
-    "@fontsource/caprasimo": "^5.0.0",
+    "@fontsource-variable/martian-mono": "^5.0.0",
+    "@fontsource-variable/schibsted-grotesk": "^5.0.0",
+    "@fontsource/ibm-plex-sans-arabic": "^5.0.0",
     "@radix-ui/react-dialog": "^1.1.15",
     "@radix-ui/react-dropdown-menu": "^2.1.16",
     "@supabase/ssr": "^0.12.7",

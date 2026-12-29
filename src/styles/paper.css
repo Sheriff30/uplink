@@ -1,0 +1,67 @@
+/* The paper a heart is written on: small squares, and a heavier line every fifth. */
+.paper {
+  --fine: rgb(232 120 124 / 0.2);
+  --heavy: rgb(232 120 124 / 0.42);
+  background-image:
+    linear-gradient(var(--heavy) 1px, transparent 1px), linear-gradient(90deg, var(--heavy) 1px, transparent 1px),
+    linear-gradient(var(--fine) 1px, transparent 1px), linear-gradient(90deg, var(--fine) 1px, transparent 1px);
+  background-size:
+    40px 40px,
+    40px 40px,
+    8px 8px,
+    8px 8px;
+}
+
+[data-theme='dark'] .paper,
+.dark .paper {
+  --fine: rgb(176 166 255 / 0.09);
+  --heavy: rgb(176 166 255 / 0.2);
+}
+
+.font-display {
+  font-stretch: 100%;
+  letter-spacing: -0.045em;
+}
+
+.font-wide {
+  font-stretch: 112.5%;
+}
+
+[dir='rtl'] .font-display {
+  /* The spaces of a typewriter's letters are too wide between Arabic words. */
+  font-family: var(--font-sans);
+  letter-spacing: 0;
+}
+
+code,
+pre {
+  font-stretch: 87.5%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rings {
+    animation: rings 0.5s ease-in-out 6;
+  }
+
+  .drawn {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: draw 1.6s 0.2s ease-out forwards;
+  }
+}
+
+@keyframes rings {
+  25% {
+    transform: rotate(-9deg);
+  }
+
+  75% {
+    transform: rotate(9deg);
+  }
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}

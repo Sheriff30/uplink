@@ -1,0 +1,226 @@
+{
+  "site": {
+    "name": "Uplink",
+    "description": "Asks your site if it’s there, every few seconds, and wakes the right person when it isn’t.",
+    "skip": "Skip to content",
+    "toLight": "Use the light theme",
+    "toDark": "Use the dark theme",
+    "menu": "Menu",
+    "main": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save"
+  },
+  "account": {
+    "open": "{name}’s account",
+    "guest": "Guest",
+    "signOut": "Sign out",
+    "monitors": "My monitors"
+  },
+  "auth": {
+    "name": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "login": {
+      "title": "Sign in",
+      "text": "Welcome back.",
+      "forgot": "Forgot your password?",
+      "new": "New here?"
+    },
+    "signUp": {
+      "title": "Create an account",
+      "text": "It takes a minute.",
+      "hint": "At least 8 characters.",
+      "submit": "Create the account",
+      "have": "Already have an account?",
+      "confirm": "Check your email for a link to confirm your account."
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "text": "Enter your email and we’ll send you a link to choose a new one.",
+      "submit": "Send the link",
+      "sent": "If there is an account with that address, a link is on its way.",
+      "back": "Back to signing in"
+    },
+    "reset": {
+      "title": "Choose a new password",
+      "password": "New password",
+      "submit": "Save the password"
+    }
+  },
+  "errors": {
+    "required": "This can’t be empty.",
+    "email": "Enter a valid email address.",
+    "long": "That’s too long.",
+    "shortPassword": "Use at least 8 characters.",
+    "longPassword": "Use 72 characters at most.",
+    "weakPassword": "That password is too easy to guess. Try a longer one.",
+    "credentials": "The email or password is incorrect.",
+    "takenEmail": "There is already an account with this address.",
+    "expiredLink": "That link has expired or was already used. Ask for a new one.",
+    "connection": "That didn’t go through. Try again in a moment.",
+    "page": "Something went wrong",
+    "pageText": "It’s on our side. Try again in a moment.",
+    "url": "A web address, like https://shop.example",
+    "tooMany": "Ten monitors is the most a sample desk can hold."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "It may have moved, or the address has a typo.",
+    "home": "Go home"
+  },
+  "nav": {
+    "pricing": "Pricing",
+    "docs": "Docs",
+    "status": "Status",
+    "changelog": "What’s new",
+    "monitors": "My monitors"
+  },
+  "home": {
+    "title": "We notice first",
+    "text": "Uplink asks your site one question every few seconds, from six cities: are you there? The moment it doesn’t answer, somebody who can fix it knows.",
+    "start": "Watch something",
+    "docs": "Read how it works",
+    "three": "What a flat line starts",
+    "askTitle": "Two cities, one answer",
+    "askText": "A missed beat is checked from somewhere else before anyone is called. Hiccups don’t ring phones.",
+    "callTitle": "The right person",
+    "callText": "Whoever can fix it, first. If they’re asleep, whoever can wake them. And when it’s back, everybody hears it’s over.",
+    "showTitle": "And your customers",
+    "showText": "A page at your own address that says what’s wrong before they have to ask.",
+    "last": "It’s quiet. That’s how you know it’s working."
+  },
+  "strip": {
+    "about": "A heartbeat drawn on paper. It goes flat when the plug is pulled.",
+    "site": "shop.example",
+    "pull": "Pull the plug",
+    "push": "Put it back",
+    "ok": "Answering, every beat",
+    "try": "Go on, it’s only a sample shop.",
+    "missed": "A beat is missed, seen from Frankfurt",
+    "second": "Cairo looks too, and gets nothing",
+    "called": "Karim’s phone rings",
+    "answered": "Karim has it. Lukas sleeps on",
+    "back": "Back after {seconds}. Everyone is told",
+    "seconds": "under a second | one second | {count} seconds"
+  },
+  "pricing": {
+    "title": "Pay for what you watch",
+    "text": "Move the handle to how many things you’d like to sleep through.",
+    "count": "no monitors | one monitor | {count} monitors",
+    "month": "Monthly",
+    "year": "Yearly",
+    "yearNote": "two months free",
+    "a": "a month",
+    "free": "Free",
+    "billed": "{amount} once a year",
+    "every": "A beat every {every}",
+    "upTo": "Up to {count} monitors",
+    "fits": "This one fits",
+    "choose": "Start here",
+    "perks": "What’s in it",
+    "sample": "Uplink is a sample: no card is asked for and nothing is charged."
+  },
+  "plan": {
+    "solo": "Solo",
+    "crew": "Crew",
+    "fleet": "Fleet"
+  },
+  "every": {
+    "five": "five minutes",
+    "one": "minute",
+    "quarter": "fifteen seconds"
+  },
+  "perk": {
+    "email": "Messages by e-mail",
+    "certs": "Certificates watched",
+    "calls": "Phone calls, in an order you choose",
+    "jobs": "Jobs that should have run",
+    "page": "A status page at your own address",
+    "api": "The API, and webhooks",
+    "cities": "Choose the cities",
+    "year": "Every beat kept for two years",
+    "person": "A person who answers, by name"
+  },
+  "docs": {
+    "title": "Docs",
+    "text": "Eight short pages. Each one answers one question.",
+    "search": "Search the docs",
+    "none": "Nothing says “{query}”. Try fewer words.",
+    "found": "nothing found | one page | {count} pages",
+    "copy": "Copy",
+    "copied": "Copied",
+    "next": "Next",
+    "prev": "Before",
+    "contents": "Pages",
+    "around": "The pages around this one"
+  },
+  "group": {
+    "start": "Start",
+    "watch": "Watching",
+    "connect": "Connecting"
+  },
+  "status": {
+    "title": "We’re all here",
+    "titleBad": "Something is wrong",
+    "text": "Uplink, watched by Uplink. Each bar is a day; the last ninety are here.",
+    "up": "{share} up",
+    "day": "{day}: nothing happened",
+    "dayBad": "{day}: {minutes} of trouble",
+    "minutes": "no minutes | one minute | {count} minutes",
+    "today": "Today",
+    "ago": "90 days ago",
+    "past": "What went wrong",
+    "lasted": "lasted {minutes}"
+  },
+  "changes": {
+    "title": "What’s new",
+    "text": "The small print of getting better. There’s a feed too, if you still read feeds.",
+    "feed": "The feed",
+    "all": "All of it"
+  },
+  "tag": {
+    "new": "New",
+    "better": "Better",
+    "fixed": "Fixed"
+  },
+  "mine": {
+    "empty": "Nothing is being watched",
+    "emptyText": "Add the first address, or look at a desk where a few have been watched for a while.",
+    "demo": "See a working desk",
+    "add": "Add a monitor",
+    "name": "What is it?",
+    "nameHint": "A name you’d recognise at three in the morning.",
+    "url": "Its address",
+    "every": "How often?",
+    "go": "Start watching",
+    "up": "Answering",
+    "down": "Down for {for}",
+    "paused": "Paused",
+    "ms": "{ms} ms",
+    "uptime": "{share} in 30 days",
+    "pull": "Pull the plug",
+    "push": "Put it back",
+    "pause": "Pause",
+    "resume": "Go on",
+    "remove": "Remove",
+    "removeTitle": "Stop watching this?",
+    "removeText": "Its beats and outages go with it.",
+    "removeYes": "Remove it",
+    "log": "What happened",
+    "logDown": "{name} went down",
+    "logBack": "and was back after {for}",
+    "logStill": "and still is",
+    "sample": "A sample desk: the beats are made up here, and the addresses are never called.",
+    "allUp": "All of them are answering",
+    "someDown": "none is down | One is down | {count} are down",
+    "for": "under a minute | a minute | {count} minutes"
+  },
+  "footer": {
+    "last": "Sleep well.",
+    "sample": "A sample service: Uplink is invented, and so are its customers."
+  }
+}
